@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jayanth Technologies Private Limited</title>
+  <link rel="stylesheet" href="style.css">
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+</head>
+<style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+ background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+
+}
+/* Header Container Layout */
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header-btn {
+  margin-left: 20px;
+  padding: 8px 18px;
+  font-size: 0.95rem;
+}
+
+/* Hide button on mobile */
+@media (max-width: 768px) {
+  .header-btn {
+    display: none;
+  }
+}
+
+/* Header */
+.header {
+  background:white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0073e6;
+}
+.logo span {
+  color: #ff6600;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  padding:0px 40px;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #0073e6;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: url("https://t4.ftcdn.net/jpg/03/08/69/75/360_F_308697506_9dsBYHXm9FwuW0qcEqimAEXUvzTwfzwe.jpg") center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: #fff;
+  padding-top: 70px; /* prevent header overlap */
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.hero p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+.btn {
+  background: #0073e6;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #005bb5;
+}
+
+/* Sections */
+.section {
+
+  padding: 60px 0;
+}
+.section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0073e6;
+}
+.bg-light {
+
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Footer */
+
+.container1 {
+	width: 90%;
+  max-width: 1100px;
+  margin: auto;
+
+}
+.container2 {
+	width: 90%;
+  max-width: 1100px;
+  margin: auto;
+
+}
+.swiper .mySwiper{
+	padding-top:90px;
+}
+.swiper {
+  width: 100%;
+height:100%;
+  padding: 40px 0;
+}
+
+.swiper-slide {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  perspective: 1000px; /* needed for 3D tilt effect */
+}
+
+
+.swiper-slide:hover .hex {
+  transform: scale(1.05);          /* slight zoom */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* highlight shadow */
+}
+
+.hex {
+  width: 260px;               /* bigger hexagon */
+  height: 350px;
+  background: #0d0d2a;
+color:white;
+  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 20px 20px;
+  text-align: center;
+  position: relative;
+  transition: transform 0.5s, box-shadow 0.5s;
+  transform-style: preserve-3d;
+}
+
+
+.hex img {
+  width: 100px;               /* bigger image */
+  height: 100px;
+  border-radius: 50%;
+  margin-top: -40px;
+  border: 3px solid #ffcc00;
+  transition: transform 0.5s;
+}
+
+/* Hover effect: scale + tilt */
+.swiper-slide:hover .hex {
+  transform: scale(1.1) rotateY(10deg) rotateX(5deg);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 768px) {
+  .hex {
+    max-width: 200px;   /* smaller cards on tablets/mobile */
+  }
+}
+
+.hex h3 {
+    margin: 10px 0 5px;
+}
+.hex p.role {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+.hex p.text {
+    font-size: 0.9rem;
+    line-height: 1.3rem;
+}
+/* Stars */
+.stars {
+    margin: 5px 0;
+}
+.stars span {
+    color: #ffcc00;
+    font-size: 1rem;
+}
+/* Quote triangle */
+/*.hex::after {
+    content: '❝';
+    font-size: 30px;
+    position: absolute;
+    bottom: -15px;
+    color: #777;
+}*/
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav ul {
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    display: none;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .nav.active ul {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
+.card-containers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+.car-container {
+	margin-top:-90px;
+}
+    .card {
+      position: relative;
+      width: 350px;
+      height: 200px;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+	margin-bottom:-30px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+/*    .card-title {
+      position: absolute;
+      bottom: 0;
+	margin-left:-20px;
+      width: 100%;
+	color:yellow;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+*/
+    @media (max-width: 768px) {
+      .card {
+        width: 45%;
+        height: 120px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        width: 100%;
+        height: 120px;
+      }
+    }
+.list{ 
+	display:flex;
+	justify-content:space-around;
+	gap:10px;
+}
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contact Form Container */
+.form-container {
+  width: 1200px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Heading */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #333;
+  position: relative;
+}
+
+.form-container h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #a0c4ff;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #f0f4ff;
+  color: #333;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.03);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background-color: #e0f0ff;
+  outline: none;
+  box-shadow: 0 0 0 2px #a0c4ff;
+}
+
+/* Submit Button */
+.btn {
+  background: linear-gradient(135deg, #a0c4ff, #cdb4db);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(160, 196, 255, 0.3);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #cdb4db, #a0c4ff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(160, 196, 255, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  .container h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+.about-container {
+	width: 90%;
+  max-width: 1100px;
+  margin: auto;	
+}
+. {
+	text-align:center;
+	margin-bottom:20px;
+}
+
+
+/* Footer Base */
+.footer {
+  background-color: #07071a;
+  color: #ffffff;
+  padding: 50px 20px 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Layout */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+/* Column Styling */
+.footer-column {
+  flex: 1 1 300px;
+  min-width: 250px;
+}
+
+.footer-logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.footer-description {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* Headings */
+.footer-heading {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  position: relative;
+  color: #fff;
+}
+
+.footer-heading::after {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background-color: #fdee53;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+/* Newsletter Form */
+.newsletter-form {
+  display: flex;
+  margin-top: 15px;
+}
+
+.newsletter-form input {
+  padding: 10px 15px;
+  flex: 1;
+  border: 1px solid #444;
+  border-radius: 4px 0 0 4px;
+  background-color: transparent;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.newsletter-form input::placeholder {
+  color: #aaa;
+}
+
+.newsletter-form button {
+  background: linear-gradient(to right, #c850c0, #ff69b4);
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background: linear-gradient(to right, #ff69b4, #c850c0);
+}
+
+/* About Us Button */
+.footer-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #c850c0, #ff69b4);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.footer-btn:hover {
+  background: linear-gradient(to right, #ff69b4, #c850c0);
+}
+
+/* Contact Info */
+.footer-column a {
+  color: #ffd;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.footer-bottom .highlight {
+  color: #fdee53;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    border-radius: 4px;
+  }
+
+  .newsletter-form button {
+    margin-top: 10px;
+    border-radius: 4px;
+  }
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 768px) {
+  .list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .list .card {
+    width: 90%;
+  }
+}
+.form-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  max-width: 900px;
+  margin: auto;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 20px;
+}
+
+
+.contact-image {
+  flex: 1;
+}
+
+.contact-image img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* Make Contact Section Stack on Mobile */
+@media (max-width: 768px) {
+  .form-container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .contact-image img {
+    max-height: 250px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .form-container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    max-width: 100%; /* ensures full width on mobile */
+  }
+
+  .contact-image {
+    display: none; /* 👈 hides image on mobile */
+  }
+
+  .contact-form {
+    width: 100%;  /* ensures the form uses full width */
+  }
+}
+/* Default styles for .list */
+.list {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Enable horizontal scroll only on mobile */
+@media (max-width: 768px) {
+  .list {
+    overflow-x: auto;
+    flex-wrap: nowrap;           /* no wrap */
+    gap: 16px;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .list::-webkit-scrollbar {
+    height: 8px; /* show scrollbar */
+  }
+
+  .list::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+  }
+
+  .list .card {
+    flex: 0 0 80%;              /* each card takes 80% of screen */
+    scroll-snap-align: start;
+    transition: transform 0.3s ease;
+  }
+
+  .list .card:hover {
+    transform: scale(1.03);     /* hover zoom on mobile/touch */
+  }
+}
+
+@media (max-width: 768px) {
+  .card-containers .card {
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card-containers .card img {
+    width: 100%;
+    height: auto;
+    max-height: 120px;
+    object-fit: contain;
+    padding: 10px;
+  }
+}
+
+
+
+</style>
+<body>
+  <!-- Header -->
+  <header class="header">
+  <div class="container nav-container">
+    <div class="logo">Jayanth Technologies Pvt Ltd</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn header-btn">Get in Touch</a>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </div>
+</header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Jayanth Technologies</h1>
+      <p>Jayanth Technologies is a creative and dynamic software provider committed to providing state-of-the-art solutions that are customized to satisfy the various needs of companies in a variety of industries. Our team of professionals uses their wealth of knowledge to deliver fast and reliable real-time data solutions that give our clients a competitive edge.</p>
+      <!----<a href="#contact" class="btn">Get in Touch</a>---->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="about-container">
+      <h2>About Us</h2>
+      <p>
+        Since its founding in 2024, Jayanth Technologies has led the way in offering cutting-edge software solutions to companies of all kinds. To deliver innovative options to our clients,our team of specialists combines decades of experience in real-time analytics, software development, and consulting.
+	</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section bg-light fade-in">
+    <div class="container2">
+      <h2>Our Services</h2>
+      <div class="list">
+        <div class="card">
+          <h3>UI/UX</h3>
+          <p>UI/UX design, is an essential component of developing digital goods such as software applications, mobile apps, and websites. The goal of UI/UX design is to make products easier to use, more accessible, and more satisfying for users overall.</p>
+        </div>
+        <div class="card">
+          <h3>software development</h3>
+          <p>Our main goals are to comprehend business needs and create efficient software for companies and organizations of various shapes and sizes. Our ongoing goal is to create reliable applications for our clients by utilizing cutting edge technology and adhering to industry best practices.</p>
+        </div>
+        <div class="card">
+          <h3>Internet Of Things (IOT)</h3>
+          <p>The term "Internet of Things" (IoT) refers to the interconnectivity of physical objects, buildings, cars (also called "smart devices" and "connected devices"), and other items embedded with software, electronics, sensors, actuators, and network connectivity that allow these objects to exchange and collect data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="why-choose-us" class="section bg-light fade-in">
+    <div class="container">
+      <h2>Why Choose Us</h2>
+      <div class="list">
+        <div class="card">
+          <h3>Our Vision</h3>
+          <p>To be a trusted technology partner, driving digital transformation and innovation for businesses worldwide.</p>
+        </div>
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p>To deliver smart, scalable IT solutions that help businesses grow, innovate, and stay ahead in a digital world.</p>
+        </div>
+        <div class="card">
+          <h3>Our Target</h3>
+          <p>To support startups, SMEs, and enterprises with reliable tech solutions that improve performance, user experience, and digital presence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="testimonials" class="section bg-light fade-in">
+  <div class="container1">
+    <h2>Testimonials</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="hex">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="JGuy Hawkins">
+            <div class="stars">★★★★★</div>
+            <h3>JGuy Hawkins</h3>
+            <p class="role">Ex CTO</p>
+            <p class="text">Our technologies integrate seamlessly with existing systems.</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="hex">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Robert Fox">
+            <div class="stars">★★★★★</div>
+            <h3>Robert Fox</h3>
+            <p class="role">Client</p>
+            <p class="text">They have the skills to tackle any technical challenge.</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="hex">
+            <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Wade Warren">
+            <div class="stars">★★★★★</div>
+            <h3>Wade Warren</h3>
+            <p class="role">Manager</p>
+            <p class="text">Choosing Jayanth Technologies was one of our best decisions.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Navigation -->
+      <div class="swiper-button-next" style="color:#ffcc00;"></div>
+      <div class="swiper-button-prev" style="color:#ffcc00;"></div>
+    </div>
+  </div>
+</section>
+
+<section id="carrer" class="section bg-light fade-in">
+<div class="card-container">
+	<h2>Careers</h2>
+	<div class="card-containers">
+    <div class="card">
+      <img src="https://logos-world.net/wp-content/uploads/2022/07/Java-Logo.png" alt="Java">
+      <!--div class="card-title">Java</div-->
+    </div>
+    <div class="card">
+      <img src="https://runestone.academy/ns/books/published/mobilecsp/_images/python-logo.png" alt="Python">
+      <!---div class="card-title">Python</div---->
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Microsoft_Azure_Logo.svg/2560px-Microsoft_Azure_Logo.svg.png" alt="Azure">
+      <!---div class="card-title">Azure</div--->
+    </div>
+    <div class="card">
+      <img src="https://images.computerwoche.de/bdb/3390403/original.jpg?quality=50&strip=all" alt="SAP">
+      <!--div class="card-title">SAP</div----->
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1200px-Amazon_Web_Services_Logo.svg.png" alt="AWS">
+      <!---div class="card-title">AWS</div-->
+    </div>
+    <div class="card">
+      <img src="https://devopedia.org/images/article/54/7602.1513404277.png" alt="DevOps">
+      <!---div class="card-title">DevOps</div---->
+    </div>
+	</div>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+  <div class="form-container">
+    <div class="contact-image">
+      <img src="https://images.stockcake.com/public/c/6/1/c61942d7-9bc6-48a9-9683-5f5a71e87201_large/futuristic-ai-portrait-stockcake.jpg" alt="Contact Us Image">
+    </div>
+    <form class="contact-form">
+      <h2>Contact Us</h2>
+      <input type="text" placeholder="Your Name..." required>
+      <input type="email" placeholder="Your Email..." required>
+      <input type="tel" placeholder="Your Phone Number...">
+      <textarea rows="5" placeholder="Your Message..."></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Logo and About Us -->
+    <div class="footer-column">
+      <img src="logo.png" alt="Jayanth Technologies Logo" class="footer-logo">
+      <p class="footer-description">
+        Our technologies are designed to seamlessly integrate with your existing systems, minimizing disruption and maximizing productivity.
+      </p>
+      <a href="#" class="footer-btn">→ ABOUT US</a>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-column">
+      <h3 class="footer-heading">Newsletter</h3>
+      <p>Integrate with your existing systems,<br> minimizing disruption and maximizing productivity.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your mail address" required>
+        <button type="submit">→ GO</button>
+      </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-column">
+      <h3 class="footer-heading">Official info:</h3>
+      <p>
+        2-4-1054/3/1, Samathapuri Colony,<br>
+        Samathapuri, Kothapet, Hyderabad,<br>
+        Telangana 500102
+      </p>
+      <p><strong>+91 6303637469</strong></p>
+      <p><a href="mailto:info@jayanthtechnologies.com">info@jayanthtechnologies.com</a></p>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    © 2023 <span class="highlight">JAYANTH TECHNOLOGIES PRIVATE LIMITED</span> All rights reserved
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Swiper initialization
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    spaceBetween: 30,
+    loop: true,
+    speed: 800,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      320: { slidesPerView: 1, spaceBetween: 20 },
+      768: { slidesPerView: 2, spaceBetween: 20 },
+      1024: { slidesPerView: 3, spaceBetween: 30 },
+    },
+  });
+
+  // Fade-in animation using Intersection Observer
+  const faders = document.querySelectorAll(".fade-in");
+
+  const appearOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
+  };
+
+  const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+
+  // Mobile menu toggle
+  const toggle = document.getElementById("menu-toggle");
+  const nav = document.querySelector(".nav");
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+});
+</script>
+</body>
+</html>
